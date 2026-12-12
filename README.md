@@ -1,6 +1,5 @@
 # Santiago Cuenu
-
-Estudiante de Ingeniería de Datos e Inteligencia Artificial en la Universidad Autónoma de Occidente (UAO). Busco mi primera oportunidad como **Analista de Datos**, **Analista BI** o **Ingeniero de Datos Jr**, incluidas prácticas.
+Ingeniero y Analista de datos con formación en análisis de datos con Python, estadística, álgebra lineal y diseño de bases de datos relacionales. He desarrollado proyectos de análisis exploratorio de datos y de gestión financiera personal, con habilidades de limpieza, análisis y visualización de datos para apoyar la toma de decisiones.
 
 ## Proyectos destacados
 
@@ -21,18 +20,4 @@ Python (pandas, matplotlib, seaborn, tkinter) · MySQL · Docker y Docker Compos
 
 ## Contacto
 
-[LinkedIn]([https://www.linkedin.com/in/TU-USUARIO-DE-LINKEDIN](https://www.linkedin.com/in/santiago-cuenu-942a283a0/)) · cuenu.alomia@gmail.com
-<!--
-**santiagocuenu/santiagocuenu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/santiago-cuenu-942a283a0/) · cuenu.alomia@gmail.com
