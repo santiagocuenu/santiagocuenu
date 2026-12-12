@@ -17,9 +17,7 @@ Estudiante de Ingeniería de Datos e Inteligencia Artificial en la Universidad A
 
 Python (pandas, matplotlib, seaborn, tkinter) · MySQL · Docker y Docker Compose · Nginx · Prometheus · Grafana · Git y GitHub · Excel
 
-## En construcción
 
-SQL analítico, dashboards de BI y pipelines ETL.
 
 ## Contacto
 
