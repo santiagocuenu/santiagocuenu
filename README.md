@@ -1,5 +1,5 @@
 # Santiago Cuenu
-Engineer and Data Analyst with a background in data analysis using Python, statistics, linear algebra, and relational database design. I have developed projects focused on exploratory data analysis and personal financial management, utilizing skills in data cleaning, analysis, and visualization to support decision-making.
+Data Engineering and AI student at Universidad Autónoma de Occidente (UAO). I build projects in exploratory data analysis, SQL databases and containerized infrastructure.
 
 ## Featured Projects
 
